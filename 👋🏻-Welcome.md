@@ -1,4 +1,4 @@
-# 👋 Thank you for your interest in the Dockero project!
+🤗 Thank you for your interest in the Dockero project!
 
 This initiative is built to **simplify Docker usage** 🐳—primarily for **beginners and backend developers**—by providing a more intuitive and streamlined development experience.
 
