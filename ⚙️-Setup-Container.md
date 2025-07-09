@@ -24,7 +24,7 @@ port = "8080:80
 name = mydebian
 image = debian:latest
 command = echo hello from debian
-restart_policy = true
+restart_policy = always | on-failure | unless-stopped
 
 [volumes]
 env = /opt/mydebian:/workspace
