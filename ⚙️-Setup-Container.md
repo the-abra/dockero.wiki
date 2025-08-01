@@ -13,7 +13,7 @@ command = echo hello from debian
 
 [volumes]
 env = /opt/mydebian:/workspace
-port = "8080:80
+port = 8080:80
 ```
 
 ### Full
